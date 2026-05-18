@@ -9,7 +9,7 @@
 - 🔭 I’m currently working on Myskills [Github Profilinator](https://github.com/rishavanand/github-profilinator)  
   
 
-- 🌱 I’m currently learning Frontend and Problem solving  
+- 🌱 I’m currently learning Backend and Problem solving  
   
 
 - ⚡ Fun fact: I love space 🚀and Fitness  
